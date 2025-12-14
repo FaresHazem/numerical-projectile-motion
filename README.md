@@ -1,6 +1,7 @@
 # Numerical Simulation and Optimization of Projectile Motion
 
-[![MATLAB](https://img.shields.io/badge/Language-MATLAB-blue)](https://www.mathworks.com/products/matlab.html) [![PDF](https://img.shields.io/badge/Report-PDF-red)]
+[![MATLAB](https://img.shields.io/badge/Language-MATLAB-blue)](https://www.mathworks.com/products/matlab.html) [![PDF](https://img.shields.io/badge/Report-PDF-red)](project_report.pdf)
+
 
 This repository contains a complete project on **numerical simulation and optimization of projectile motion**. It includes theoretical derivation, MATLAB simulations, error analysis, and launch angle optimization under linear and quadratic air resistance.
 
